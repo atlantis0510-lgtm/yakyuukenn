@@ -1,4 +1,4 @@
-﻿image,character,mode,dialogue,dialogue_draw,dialogue_win,dialogue_lose,initial_clothing,remove_item,add_ite,next_stage,next_end,next_continue
+﻿image,character,mode,dialogue,dialogue_draw,dialogue_win,dialogue_lose,initial_clothing,remove_item,add_item,next_stage,next_end,next_continue
 000.png,夜見れな,system,えあ～、野球拳で勝負？まあ暇だからやってあげようかな～,あいこで～、しょっ！,ふふっ、私の勝ち～！え～、もう一回？,あちゃ〜、負けちゃった……でも、もう負けないからね～！,ヒール|白手袋|ニーソックス|ワンピースドレス|ブラ|ショーツ,,,,,
 001.png,夜見れな,game,むぅ……ま、まあヒールくらいは別に……,あいこで…しょ…っ！,ふふっ、私の勝ち～！え～、もう一回？,えーっ、また負けちゃった……、つ、次は負けないよっ！,,ヒール,,,,
 002.png,夜見れな,game,て、手袋も衣装だよね？,あ、あいこね…、じゃんけん～…,ふふっ、私の勝ち～！え～、もう一回？,えっ、ま、また負けぇ……？い、いや、まだまだ……！,,白手袋,,,,
