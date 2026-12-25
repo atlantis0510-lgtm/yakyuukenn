@@ -14,7 +14,6 @@
     main { min-height: 0; }
     #gamePlayArea { min-height: 0; gap: .45rem; }
 
-    /* 画像を左に大きく、右側に着用状況、その下寄りに相手の手を配置 */
     #visualRow {
       width: 100%;
       height: min(59dvh, 570px);
@@ -39,13 +38,7 @@
       border-radius: .65rem;
       box-shadow: 0 1px 3px rgb(15 23 42 / .08);
     }
-    #charImage {
-      display: block;
-      width: auto;
-      height: 100%;
-      max-width: 100%;
-      object-fit: contain;
-    }
+    #charImage { display: block; width: auto; height: 100%; max-width: 100%; object-fit: contain; }
     #clothingStatus {
       grid-column: 2;
       grid-row: 1;
@@ -62,17 +55,8 @@
       line-height: 1.5;
       color: #475569;
     }
-    #clothingStatusLabel {
-      display: block;
-      margin-bottom: .35rem;
-      font-weight: 800;
-      color: #334155;
-    }
-    #clothingStatusItems {
-      list-style: disc;
-      padding-left: 1.2rem;
-      margin: 0;
-    }
+    #clothingStatusLabel { display: block; margin-bottom: .35rem; font-weight: 800; color: #334155; }
+    #clothingStatusItems { list-style: disc; padding-left: 1.2rem; margin: 0; }
     #clothingStatusItems li { padding: .04rem 0; overflow-wrap: anywhere; }
     #opponentHandDisplay {
       grid-column: 2;
@@ -96,7 +80,6 @@
     #opponentHandEmoji { font-size: 2rem; line-height: 1.1; }
     #opponentHandName { font-size: .9rem; font-weight: 800; color: #4338ca; }
 
-    /* キャラ名とコメントは画像の下に横書きでまとめる */
     #dialoguePanel {
       flex: 0 0 auto;
       width: 100%;
@@ -113,36 +96,22 @@
       border-radius: .65rem;
       box-shadow: 0 1px 3px rgb(15 23 42 / .05);
     }
-    #charName {
-      flex: 0 0 auto;
-      color: #4f46e5;
-      font-size: .8rem;
-      font-weight: 800;
-      padding-bottom: .25rem;
-      border-bottom: 1px solid #e0e7ff;
-    }
-    #dialogueText {
-      min-width: 0;
-      overflow-wrap: anywhere;
-      white-space: pre-wrap;
-      font-size: .95rem;
-      line-height: 1.55;
-      color: #334155;
-    }
+    #charName { flex: 0 0 auto; color: #4f46e5; font-size: .8rem; font-weight: 800; padding-bottom: .25rem; border-bottom: 1px solid #e0e7ff; }
+    #dialogueText { min-width: 0; overflow-wrap: anywhere; white-space: pre-wrap; font-size: .95rem; line-height: 1.55; color: #334155; }
     #roundInfo { width: 100%; max-width: 760px; margin: .05rem auto 0; flex: 0 0 auto; }
-    #roundResultPanel {
+    #roundResultPanel, #choicePanel {
       display: flex;
       flex-direction: column;
-      gap: .3rem;
+      gap: .35rem;
       padding: .7rem .85rem;
       background: #fff;
       border: 1px solid #c7d2fe;
       border-radius: .65rem;
       box-shadow: 0 1px 3px rgb(15 23 42 / .05);
     }
-    #roundResultTitle { font-size: 1rem; font-weight: 800; color: #334155; }
-    #roundResultMessage { font-size: .85rem; line-height: 1.4; color: #64748b; }
-    #continueRoundButton { padding: .55rem .8rem; font-size: .88rem; }
+    #roundResultTitle, #choiceTitle { font-size: 1rem; font-weight: 800; color: #334155; }
+    #roundResultMessage, #choiceMessage { font-size: .85rem; line-height: 1.4; color: #64748b; }
+    #continueRoundButton, #endBranchButton, #continueBranchButton { padding: .55rem .8rem; font-size: .88rem; }
     #actionControls { flex: 0 0 auto; padding-top: .2rem; padding-bottom: .1rem; }
     #actionControls .instruction { margin-bottom: .3rem; }
     #actionControls .hand-btn { padding: .55rem .4rem; }
@@ -160,7 +129,6 @@
       #modeSelectModal { padding: 1.1rem; }
       #modeSelectModal button { text-align: left; padding-left: .9rem; padding-right: .6rem; }
       #gamePlayArea { flex: 1 1 auto; width: 100%; justify-content: flex-start; gap: .3rem; overflow: hidden; }
-      /* スマホも画像を大きく。右側は着用状況を上、相手の手を下に */
       #visualRow {
         flex: 0 0 auto;
         height: min(47dvh, 385px);
@@ -172,42 +140,23 @@
       }
       #imageFrame { grid-column: 1; grid-row: 1 / span 2; border-radius: .5rem; }
       #charImage { max-width: 100%; max-height: 100%; }
-      #clothingStatus {
-        grid-column: 2;
-        grid-row: 1;
-        padding: .35rem .4rem;
-        font-size: .7rem;
-        line-height: 1.35;
-        border-radius: .5rem;
-      }
+      #clothingStatus { grid-column: 2; grid-row: 1; padding: .35rem .4rem; font-size: .7rem; line-height: 1.35; border-radius: .5rem; }
       #clothingStatusLabel { margin-bottom: .18rem; font-size: .7rem; }
       #clothingStatusItems { padding-left: 1rem; }
       #clothingStatusItems li { padding: .025rem 0; }
-      #opponentHandDisplay {
-        grid-column: 2;
-        grid-row: 2;
-        flex-direction: column;
-        gap: .15rem;
-        padding: .3rem .2rem;
-        border-radius: .5rem;
-      }
+      #opponentHandDisplay { grid-column: 2; grid-row: 2; flex-direction: column; gap: .15rem; padding: .3rem .2rem; border-radius: .5rem; }
       #opponentHandLabel { font-size: .65rem; line-height: 1.25; }
       #opponentHandEmoji { font-size: 1.55rem; }
       #opponentHandName { font-size: .75rem; }
-      #dialoguePanel {
-        max-height: 92px;
-        min-height: 65px;
-        padding: .4rem .55rem;
-        gap: .18rem;
-        border-radius: .5rem;
-      }
+      #dialoguePanel { max-height: 92px; min-height: 65px; padding: .4rem .55rem; gap: .18rem; border-radius: .5rem; }
       #charName { font-size: .7rem; padding-bottom: .15rem; }
       #dialogueText { font-size: .8rem; line-height: 1.4; }
       #roundInfo { margin-top: 0; }
-      #roundResultPanel { gap: .2rem; padding: .45rem .55rem; }
-      #roundResultTitle { font-size: .88rem; }
-      #roundResultMessage { font-size: .72rem; }
-      #continueRoundButton { padding: .38rem .5rem; font-size: .77rem; }
+      #roundResultPanel, #choicePanel { gap: .2rem; padding: .45rem .55rem; }
+      #roundResultTitle, #choiceTitle { font-size: .88rem; }
+      #roundResultMessage, #choiceMessage { font-size: .72rem; }
+      #continueRoundButton, #endBranchButton, #continueBranchButton { padding: .38rem .5rem; font-size: .77rem; }
+      #choiceButtons { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
       #actionControls { width: 100%; max-width: none; padding-top: .1rem; }
       #actionControls .instruction { margin-bottom: .2rem; font-size: .72rem; }
       #actionControls .hand-btn { padding: .38rem .18rem; }
@@ -260,22 +209,18 @@
       <p class="text-xs text-slate-500">プレイするモードを選んでください。</p>
       <p id="preloadWarning" class="hidden text-xs text-amber-700 bg-amber-50 border border-amber-200 rounded p-2 text-left"></p>
       <div class="space-y-3 pt-2">
-        <button onclick="startGame('normal')" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg shadow transition text-sm text-left">通常モード (HP : 3)</button>
-        <button onclick="startGame('musou')" class="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm text-left">無双モード (HP : 無限・未来予知)</button>
+        <button onclick="startGame('normal')" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg shadow transition text-sm text-left pl-4">通常モード (HP : 3)</button>
+        <button onclick="startGame('musou')" class="w-full py-3 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-lg shadow transition text-sm text-left pl-4">無双モード (HP : 無限・未来予知)</button>
       </div>
     </div>
 
     <div id="gamePlayArea" class="hidden w-full flex-1 flex flex-col justify-center">
       <div id="visualRow">
-        <div id="imageFrame">
-          <img id="charImage" alt="キャラクター画像">
-        </div>
-
+        <div id="imageFrame"><img id="charImage" alt="キャラクター画像"></div>
         <section id="clothingStatus" aria-live="polite" aria-label="現在の着用状態">
           <div id="clothingStatusLabel">現在の着用状態</div>
           <ul id="clothingStatusItems"><li>読み込み中</li></ul>
         </section>
-
         <div id="opponentHandDisplay" aria-live="polite" aria-label="相手の手">
           <div id="opponentHandLabel">相手の手</div>
           <div id="opponentHandEmoji">？</div>
@@ -294,6 +239,14 @@
           <div id="roundResultMessage"></div>
           <button id="continueRoundButton" onclick="continueAfterRound()" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg shadow transition">次の勝負へ</button>
         </div>
+        <div id="choicePanel" class="hidden">
+          <div id="choiceTitle">この先どうする？</div>
+          <div id="choiceMessage">終了するか、追加ステージへ進むか選択してください。</div>
+          <div id="choiceButtons">
+            <button id="endBranchButton" onclick="chooseBranch('end')" class="bg-slate-600 hover:bg-slate-700 text-white font-bold rounded-lg shadow transition">終了して眺める</button>
+            <button id="continueBranchButton" onclick="chooseBranch('continue')" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg shadow transition">まだ続ける</button>
+          </div>
+        </div>
       </div>
 
       <div id="actionControls" class="w-full max-w-md mx-auto">
@@ -305,6 +258,7 @@
         </div>
       </div>
 
+      <div id="choicePlaceholder" class="hidden"></div>
       <div id="resultControls" class="hidden w-full max-w-xs mx-auto text-center">
         <div id="finalResultTitle" class="text-lg font-bold text-slate-700 mb-2"></div>
         <button onclick="resetGame()" class="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-lg shadow transition text-sm">もう一度遊ぶ</button>
@@ -315,10 +269,22 @@
   <footer class="bg-white border-t border-slate-200 py-2 text-center text-xs text-slate-400">&copy; じゃんけんゲーム</footer>
 
   <script>
+    'use strict';
+
+    // モードの意味：system/game/bonus=じゃんけん、choice=分岐、ending=通常終了、gameover=敗北終了
+    const PLAYABLE_MODES = new Set(['system', 'start', 'game', 'bonus']);
+    const ENDING_MODES = new Set(['ending', 'clear']);
+    const HANDS = ['rock', 'scissors', 'paper'];
+    const HAND_LABELS = {
+      rock: { name: 'グー', emoji: '✊' },
+      scissors: { name: 'チョキ', emoji: '✌️' },
+      paper: { name: 'パー', emoji: '🖐️' }
+    };
+
     let gameMode = 'normal';
     let currentHp = 3;
-    let currentStage = 0;
-    let maxStage = 5;
+    let currentImage = '000.png';
+    let currentRow = null;
     let csvDatabase = {};
     let preloadedImages = new Map();
     let failedImages = [];
@@ -326,16 +292,8 @@
     let handRevealed = false;
     let roundPending = false;
     let pendingOutcome = null;
-    let gameFinished = false;
     let remainingClothing = [];
-    let processedClothingStages = new Set();
-
-    const HANDS = ['rock', 'scissors', 'paper'];
-    const HAND_LABELS = {
-      rock: { name: 'グー', emoji: '✊' },
-      scissors: { name: 'チョキ', emoji: '✌️' },
-      paper: { name: 'パー', emoji: '🖐️' }
-    };
+    let processedStages = new Set();
 
     function splitItems(value) {
       return String(value || '').split('|').map(item => item.trim()).filter(Boolean);
@@ -347,31 +305,19 @@
       let record = [];
       let field = '';
       let inQuotes = false;
-
       for (let i = 0; i < text.length; i++) {
         const ch = text[i];
         if (inQuotes) {
-          if (ch === '"' && text[i + 1] === '"') {
-            field += '"';
-            i++;
-          } else if (ch === '"') {
-            inQuotes = false;
-          } else {
-            field += ch;
-          }
-        } else if (ch === '"' && field.length === 0) {
-          inQuotes = true;
-        } else if (ch === ',') {
-          record.push(field.trim());
-          field = '';
-        } else if (ch === '\n') {
+          if (ch === '"' && text[i + 1] === '"') { field += '"'; i++; }
+          else if (ch === '"') inQuotes = false;
+          else field += ch;
+        } else if (ch === '"' && field.length === 0) inQuotes = true;
+        else if (ch === ',') { record.push(field.trim()); field = ''; }
+        else if (ch === '\n') {
           record.push(field.trim());
           if (record.some(value => value !== '')) records.push(record);
-          record = [];
-          field = '';
-        } else if (ch !== '\r') {
-          field += ch;
-        }
+          record = []; field = '';
+        } else if (ch !== '\r') field += ch;
       }
       record.push(field.trim());
       if (record.some(value => value !== '')) records.push(record);
@@ -387,7 +333,11 @@
       if (headerIndex < 0) throw new Error('CSVのヘッダー行（image, character）が見つかりません。');
 
       const headers = records[headerIndex].map(value => value.trim().replace(/^\uFEFF/, ''));
-      const requiredHeaders = ['image', 'character', 'mode', 'dialogue', 'dialogue_draw', 'dialogue_win', 'dialogue_lose', 'initial_clothing', 'remove_item'];
+      const requiredHeaders = [
+        'image', 'character', 'mode', 'dialogue', 'dialogue_draw', 'dialogue_win',
+        'dialogue_lose', 'initial_clothing', 'remove_item', 'add_item',
+        'next_stage', 'next_end', 'next_continue'
+      ];
       const missingHeaders = requiredHeaders.filter(header => !headers.includes(header));
       if (missingHeaders.length) throw new Error('CSVに必要な列がありません：' + missingHeaders.join(', '));
 
@@ -397,18 +347,33 @@
         headers.forEach((header, index) => { row[header] = (values[index] || '').trim(); });
         const filename = row.image;
         if (!filename || !/\.(png|jpe?g|webp)$/i.test(filename)) continue;
+        if (db[filename]) throw new Error(`CSV内で画像名が重複しています：${filename}`);
         db[filename] = row;
       }
-      if (Object.keys(db).length === 0) throw new Error('CSVに画像データが登録されていません。');
       if (!db['000.png']) throw new Error('開始画像 000.png がCSVに登録されていません。');
+      if (!splitItems(db['000.png'].initial_clothing).length) {
+        throw new Error('000.png の initial_clothing に初期の着用状態を登録してください。');
+      }
 
-      const initialItems = splitItems(db['000.png'].initial_clothing);
-      if (initialItems.length === 0) throw new Error('000.png の initial_clothing に初期の着用状態を登録してください。');
-      const knownItems = new Set(initialItems);
+      const validModes = new Set(['system', 'start', 'game', 'bonus', 'choice', 'ending', 'clear', 'gameover']);
       for (const [filename, row] of Object.entries(db)) {
-        const unknownItems = splitItems(row.remove_item).filter(item => !knownItems.has(item));
-        if (unknownItems.length) {
-          throw new Error(`${filename} の remove_item に初期着用リストにない項目があります：${unknownItems.join('、')}`);
+        if (!validModes.has((row.mode || '').toLowerCase())) {
+          throw new Error(`${filename} の mode が正しくありません。使用できる値：system / game / choice / bonus / ending / gameover`);
+        }
+        for (const targetField of ['next_stage', 'next_end', 'next_continue']) {
+          const target = row[targetField];
+          if (target && !db[target]) throw new Error(`${filename} の ${targetField} に指定された ${target} がCSVにありません。`);
+        }
+        if (row.mode === 'choice') {
+          if (!row.next_end || !row.next_continue) {
+            throw new Error(`${filename} は mode=choice なので、next_end と next_continue の両方が必要です。`);
+          }
+          if (!ENDING_MODES.has(db[row.next_end].mode.toLowerCase())) {
+            throw new Error(`${filename} の next_end には mode=ending の画像を指定してください。`);
+          }
+          if (db[row.next_continue].mode.toLowerCase() !== 'bonus') {
+            throw new Error(`${filename} の next_continue には mode=bonus の画像を指定してください。`);
+          }
         }
       }
       return db;
@@ -421,17 +386,8 @@
       await Promise.all(filenames.map(filename => new Promise(resolve => {
         const img = new Image();
         preloadedImages.set(filename, img);
-        img.onload = () => {
-          completed++;
-          loadingStatus.textContent = `画像を先読み中… ${completed}/${filenames.length}`;
-          resolve();
-        };
-        img.onerror = () => {
-          failedImages.push(filename);
-          completed++;
-          loadingStatus.textContent = `画像を先読み中… ${completed}/${filenames.length}`;
-          resolve();
-        };
+        img.onload = () => { completed++; loadingStatus.textContent = `画像を先読み中… ${completed}/${filenames.length}`; resolve(); };
+        img.onerror = () => { failedImages.push(filename); completed++; loadingStatus.textContent = `画像を先読み中… ${completed}/${filenames.length}`; resolve(); };
         img.src = filename;
       })));
     }
@@ -440,20 +396,11 @@
       const response = await fetch('data.csv', { cache: 'no-cache' });
       if (!response.ok) throw new Error(`data.csv の読み込みに失敗しました（HTTP ${response.status}）。`);
       csvDatabase = parseCSV(await response.text());
-
-      const stageKeys = Object.keys(csvDatabase)
-        .map(filename => parseInt(filename.replace(/\.(png|jpe?g|webp)$/i, ''), 10))
-        .filter(number => Number.isInteger(number) && number < 100);
-      if (stageKeys.length === 0) throw new Error('CSVからステージ番号を判断できませんでした。');
-      maxStage = Math.max(...stageKeys);
-
       document.getElementById('loadingStatus').textContent = `画像を先読み中… 0/${Object.keys(csvDatabase).length}`;
       await preloadAllImages();
     }
 
-    function randomHand() {
-      return HANDS[Math.floor(Math.random() * HANDS.length)];
-    }
+    function randomHand() { return HANDS[Math.floor(Math.random() * HANDS.length)]; }
 
     function setCharacterImage(filename) {
       const img = document.getElementById('charImage');
@@ -465,16 +412,6 @@
       };
       const preloaded = preloadedImages.get(filename);
       img.src = preloaded && preloaded.complete && preloaded.naturalWidth > 0 ? preloaded.src : filename;
-    }
-
-    function updateClothingForStage(filename, data) {
-      if (processedClothingStages.has(filename)) return;
-      splitItems(data.remove_item).forEach(item => {
-        const index = remainingClothing.indexOf(item);
-        if (index >= 0) remainingClothing.splice(index, 1);
-      });
-      processedClothingStages.add(filename);
-      renderClothingStatus();
     }
 
     function renderClothingStatus() {
@@ -493,82 +430,109 @@
       }
     }
 
+    function applyClothingChanges(filename, row) {
+      if (processedStages.has(filename)) return;
+      // 同一ステージの効果は、敗北後の再戦時に重複適用しない。
+      splitItems(row.remove_item).forEach(item => {
+        const index = remainingClothing.indexOf(item);
+        if (index >= 0) remainingClothing.splice(index, 1);
+      });
+      splitItems(row.add_item).forEach(item => {
+        if (!remainingClothing.includes(item)) remainingClothing.push(item);
+      });
+      processedStages.add(filename);
+      renderClothingStatus();
+    }
+
+    function updateHpDisplay() {
+      document.getElementById('hpValue').textContent = gameMode === 'musou'
+        ? '無限 (∞)'
+        : '♥'.repeat(Math.max(0, currentHp));
+    }
+
+    function hideAllGamePanels() {
+      ['roundResultPanel', 'choicePanel', 'actionControls', 'resultControls'].forEach(id => {
+        document.getElementById(id).classList.add('hidden');
+      });
+    }
+
+    function loadStage(filename) {
+      const row = csvDatabase[filename];
+      if (!row) {
+        showLoadError(`遷移先の ${filename} がCSVにありません。next_stage / next_end / next_continue と画像名を確認してください。`);
+        return;
+      }
+
+      currentImage = filename;
+      currentRow = row;
+      roundPending = false;
+      pendingOutcome = null;
+      currentOpponentHand = null;
+      handRevealed = false;
+      hideAllGamePanels();
+
+      applyClothingChanges(filename, row);
+      setCharacterImage(filename);
+      document.getElementById('charName').textContent = row.character || 'キャラクター';
+      document.getElementById('dialogueText').textContent = row.dialogue || '';
+
+      const mode = (row.mode || '').toLowerCase();
+      if (PLAYABLE_MODES.has(mode)) {
+        currentOpponentHand = randomHand();
+        handRevealed = gameMode === 'musou';
+        document.getElementById('actionControls').classList.remove('hidden');
+        document.getElementById('opponentHandDisplay').classList.remove('hidden');
+        renderOpponentHand();
+        return;
+      }
+
+      if (mode === 'choice') {
+        document.getElementById('choicePanel').classList.remove('hidden');
+        document.getElementById('opponentHandDisplay').classList.add('hidden');
+        document.getElementById('choiceMessage').textContent = row.choice_message || '終了するか、追加ステージへ進むか選択してください。';
+        return;
+      }
+
+      if (ENDING_MODES.has(mode) || mode === 'gameover') {
+        document.getElementById('resultControls').classList.remove('hidden');
+        document.getElementById('opponentHandDisplay').classList.add('hidden');
+        document.getElementById('finalResultTitle').textContent = mode === 'gameover' ? 'ゲームオーバー' : 'クリア！';
+        return;
+      }
+
+      showLoadError(`${filename} の mode「${row.mode}」に対応していません。`);
+    }
+
     function startGame(mode) {
       if (!Object.keys(csvDatabase).length) return;
       gameMode = mode;
       currentHp = mode === 'musou' ? Infinity : 3;
-      currentStage = 0;
-      currentOpponentHand = randomHand();
-      handRevealed = mode === 'musou';
-      roundPending = false;
-      pendingOutcome = null;
-      gameFinished = false;
       remainingClothing = splitItems(csvDatabase['000.png'].initial_clothing);
-      processedClothingStages = new Set();
-
+      processedStages = new Set();
+      updateHpDisplay();
       document.getElementById('modeSelectModal').classList.add('hidden');
       document.getElementById('gamePlayArea').classList.remove('hidden');
-      document.getElementById('actionControls').classList.remove('hidden');
-      document.getElementById('resultControls').classList.add('hidden');
-      document.getElementById('roundResultPanel').classList.add('hidden');
+      document.getElementById('opponentHandDisplay').classList.remove('hidden');
       renderClothingStatus();
-      updateUI();
-    }
-
-    function updateUI() {
-      document.getElementById('hpValue').textContent = gameMode === 'musou'
-        ? '無限 (∞)'
-        : '♥'.repeat(Math.max(0, currentHp));
-
-      const isGameOver = gameMode !== 'musou' && currentHp <= 0;
-      const imgFilename = isGameOver ? '100.png' : String(currentStage).padStart(3, '0') + '.png';
-      const data = csvDatabase[imgFilename];
-      if (!data) {
-        showLoadError(`CSVに ${imgFilename} のデータがありません。ステージ用画像の登録を確認してください。`);
-        return;
-      }
-
-      if (!isGameOver) updateClothingForStage(imgFilename, data);
-      setCharacterImage(imgFilename);
-      document.getElementById('charName').textContent = data.character || 'キャラクター';
-      document.getElementById('dialogueText').textContent = data.dialogue || '';
-
-      gameFinished = isGameOver || currentStage >= maxStage;
-      roundPending = false;
-      pendingOutcome = null;
-      document.getElementById('actionControls').classList.toggle('hidden', gameFinished);
-      document.getElementById('resultControls').classList.toggle('hidden', !gameFinished);
-      document.getElementById('roundResultPanel').classList.add('hidden');
-      document.getElementById('finalResultTitle').textContent = isGameOver ? 'ゲームオーバー' : 'クリア！';
-      renderOpponentHand();
+      loadStage('000.png');
     }
 
     function renderOpponentHand() {
       const emoji = document.getElementById('opponentHandEmoji');
       const name = document.getElementById('opponentHandName');
       const label = document.getElementById('opponentHandLabel');
-      if (gameFinished) {
-        label.textContent = '相手の手';
-        emoji.textContent = '—';
-        name.textContent = '勝負終了';
-        return;
+      if (!currentOpponentHand) {
+        label.textContent = '相手の手'; emoji.textContent = '—'; name.textContent = '—'; return;
       }
       const reveal = handRevealed || roundPending || gameMode === 'musou';
-      if (reveal && currentOpponentHand) {
+      if (reveal) {
         const hand = HAND_LABELS[currentOpponentHand];
         emoji.textContent = hand.emoji;
         name.textContent = hand.name;
         label.textContent = gameMode === 'musou' && !roundPending ? '未来予知' : '相手の手';
       } else {
-        emoji.textContent = '？';
-        name.textContent = '未公開';
-        label.textContent = '相手の手';
+        emoji.textContent = '？'; name.textContent = '未公開'; label.textContent = '相手の手';
       }
-    }
-
-    function getCurrentStageData() {
-      const filename = String(currentStage).padStart(3, '0') + '.png';
-      return csvDatabase[filename] || {};
     }
 
     function showRoundResult(title, message, buttonLabel) {
@@ -581,48 +545,52 @@
     }
 
     function playHand(playerHand) {
-      if (gameFinished || roundPending || currentHp <= 0 || currentStage >= maxStage || !currentOpponentHand) return;
+      const mode = (currentRow?.mode || '').toLowerCase();
+      if (!PLAYABLE_MODES.has(mode) || roundPending || !currentOpponentHand) return;
 
-      const opponentHand = currentOpponentHand;
-      handRevealed = true;
       roundPending = true;
+      handRevealed = true;
+      const opponentHand = currentOpponentHand;
       const isDraw = playerHand === opponentHand;
       const isPlayerWin = !isDraw && (
         (playerHand === 'rock' && opponentHand === 'scissors') ||
         (playerHand === 'scissors' && opponentHand === 'paper') ||
         (playerHand === 'paper' && opponentHand === 'rock')
       );
-      const stageData = getCurrentStageData();
 
       if (isDraw) {
         pendingOutcome = 'draw';
-        document.getElementById('dialogueText').textContent = stageData.dialogue_draw || 'あいこ！もう一度勝負！';
+        document.getElementById('dialogueText').textContent = currentRow.dialogue_draw || 'あいこ！もう一度勝負！';
         showRoundResult('あいこ！', '同じ手でした。もう一度勝負しましょう。', 'もう一度勝負');
         return;
       }
 
       if (isPlayerWin) {
-        // キャラクターが負けたときのセリフを結果画面で表示する。
         pendingOutcome = 'playerWin';
-        document.getElementById('dialogueText').textContent = stageData.dialogue_lose || 'あちゃ〜、負けちゃった……でも次は負けないから！';
+        document.getElementById('dialogueText').textContent = currentRow.dialogue_lose || 'あちゃ〜、負けちゃった……でも次は負けないから！';
         showRoundResult('あなたの勝ち！', '相手が負けました。セリフを確認してから次へ進みます。', '次のステージへ');
         return;
       }
 
-      // キャラクターが勝った（プレイヤーが負けた）ときのセリフ。
       pendingOutcome = 'playerLose';
       if (gameMode !== 'musou') currentHp--;
-      document.getElementById('hpValue').textContent = gameMode === 'musou'
-        ? '無限 (∞)'
-        : '♥'.repeat(Math.max(0, currentHp));
-      document.getElementById('dialogueText').textContent = stageData.dialogue_win || 'ふふっ、私の勝ち！もう一回勝負！';
-
+      updateHpDisplay();
+      document.getElementById('dialogueText').textContent = currentRow.dialogue_win || 'ふふっ、私の勝ち！もう一回勝負！';
       const gameOverNext = gameMode !== 'musou' && currentHp <= 0;
-      showRoundResult(
-        'あなたの負け…',
-        gameOverNext ? 'HPがなくなりました。結果を確認しましょう。' : '相手はもう一度勝負したそうです。',
-        gameOverNext ? '結果を見る' : 'もう一度勝負'
-      );
+      showRoundResult('あなたの負け…', gameOverNext ? 'HPがなくなりました。結果を確認しましょう。' : '相手はもう一度勝負したそうです。', gameOverNext ? '結果を見る' : 'もう一度勝負');
+    }
+
+    function getNextStageImage(row) {
+      if (row.next_stage) return row.next_stage;
+      const match = currentImage.match(/^(.*?)(\d+)(\.(?:png|jpe?g|webp))$/i);
+      if (!match) return null;
+      const nextNumber = String(Number(match[2]) + 1).padStart(match[2].length, '0');
+      return `${match[1]}${nextNumber}${match[3]}`;
+    }
+
+    function findGameOverImage() {
+      if (csvDatabase['100.png']?.mode?.toLowerCase() === 'gameover') return '100.png';
+      return Object.keys(csvDatabase).find(filename => csvDatabase[filename].mode.toLowerCase() === 'gameover') || null;
     }
 
     function continueAfterRound() {
@@ -633,24 +601,34 @@
       document.getElementById('roundResultPanel').classList.add('hidden');
 
       if (outcome === 'playerWin') {
-        currentStage++;
-        currentOpponentHand = randomHand();
-        handRevealed = gameMode === 'musou';
-        updateUI();
+        const nextImage = getNextStageImage(currentRow);
+        if (!nextImage) { showLoadError(`${currentImage} の次の遷移先を決められません。next_stage を設定してください。`); return; }
+        loadStage(nextImage);
         return;
       }
 
       if (outcome === 'playerLose' && gameMode !== 'musou' && currentHp <= 0) {
-        handRevealed = false;
-        updateUI();
+        const gameOverImage = findGameOverImage();
+        if (!gameOverImage) { showLoadError('HPがなくなりましたが、mode=gameover の行がCSVにありません。'); return; }
+        loadStage(gameOverImage);
         return;
       }
 
-      // あいこ、またはHPが残っている敗北：同じステージで次の勝負へ。
+      // あいこ、またはHPが残っている敗北は同じステージで再戦。
       currentOpponentHand = randomHand();
       handRevealed = gameMode === 'musou';
       document.getElementById('actionControls').classList.remove('hidden');
       renderOpponentHand();
+    }
+
+    function chooseBranch(branch) {
+      if ((currentRow?.mode || '').toLowerCase() !== 'choice') return;
+      const target = branch === 'end' ? currentRow.next_end : currentRow.next_continue;
+      if (!target) {
+        showLoadError(`${currentImage} の ${branch === 'end' ? 'next_end' : 'next_continue'} が空欄です。`);
+        return;
+      }
+      loadStage(target);
     }
 
     function showLoadError(message) {
@@ -664,9 +642,11 @@
     function resetGame() {
       roundPending = false;
       pendingOutcome = null;
-      document.getElementById('modeSelectModal').classList.remove('hidden');
+      currentRow = null;
       document.getElementById('gamePlayArea').classList.add('hidden');
       document.getElementById('roundResultPanel').classList.add('hidden');
+      document.getElementById('choicePanel').classList.add('hidden');
+      document.getElementById('modeSelectModal').classList.remove('hidden');
     }
 
     window.addEventListener('DOMContentLoaded', async () => {
